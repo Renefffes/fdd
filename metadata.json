@@ -1,0 +1,6 @@
+{
+  "name": "Sky Gradient",
+  "description": "An immersive, pristine full-screen sky gradient inspired by the natural blue-to-cyan atmosphere of the original app layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
